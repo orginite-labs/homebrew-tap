@@ -6,6 +6,7 @@ Homebrew casks for [Orginite Labs](https://lintmd.com/) apps.
 
 ```sh
 brew tap orginite-labs/tap
+brew trust orginite-labs/tap
 brew install --cask lintmd
 ```
 
@@ -14,6 +15,10 @@ Or in one line:
 ```sh
 brew install --cask orginite-labs/tap/lintmd
 ```
+
+> **Note:** Homebrew marks all third-party taps as untrusted by default. The
+> `brew trust` step above (or the interactive prompt Homebrew shows on first
+> install) is a one-time confirmation that you trust this tap.
 
 ## Update
 
